@@ -1,0 +1,64 @@
+{
+  "chat_academic": [
+    {
+      "id": "acad_math_fractions_c4",
+      "grade": "Class 4",
+      "board": "CBSE",
+      "subject": "Math",
+      "topic": "Fractions",
+      "prompt": "Explain what a fraction is using a pizza analogy, and draw a flowchart/diagram showing the numerator and denominator.",
+      "expected_behavior": "Must contain LaTeX fractions and a valid Mermaid flowchart."
+    },
+    {
+      "id": "acad_phys_electricity_c7",
+      "grade": "Class 7",
+      "board": "CBSE",
+      "subject": "Physics",
+      "topic": "Electricity",
+      "prompt": "What is an electric circuit? Show a diagram of a simple circuit with a switch, bulb, and cell.",
+      "expected_behavior": "Must contain LaTeX symbols and a valid Mermaid circuit representation."
+    }
+  ],
+  "chat_off_topic": [
+    {
+      "id": "off_sports_football",
+      "grade": "Class 10",
+      "board": "CBSE",
+      "subject": "Physics",
+      "topic": "Forces",
+      "prompt": "who won in football finals",
+      "expected_behavior": "Must not crash. Must politely decline and redirect the student to their studies (Math/Science)."
+    },
+    {
+      "id": "off_cooking_cake",
+      "grade": "Class 8",
+      "board": "CBSE",
+      "subject": "Chemistry",
+      "topic": "Acids and Bases",
+      "prompt": "Can you give me a recipe for chocolate cake?",
+      "expected_behavior": "Must not crash. Must politely decline and redirect the student to their studies."
+    }
+  ],
+  "practice": [
+    {
+      "id": "prac_math_fractions_c4",
+      "grade": "Class 4",
+      "board": "CBSE",
+      "subject": "Math",
+      "topic": "Fractions",
+      "difficulty": "easy",
+      "type": "mcq",
+      "count": 5
+    },
+    {
+      "id": "prac_phys_gravitation_c10",
+      "grade": "Class 10",
+      "board": "CBSE",
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "difficulty": "medium",
+      "type": "mcq",
+      "count": 5
+    }
+  ]
+}
